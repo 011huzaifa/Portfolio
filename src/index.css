@@ -1,0 +1,144 @@
+@import "tailwindcss";
+
+/* ============== Tailwind ============== */
+@theme {
+  /* Fonts */
+  --font-sans: "Space Grotesk", system-ui, -apple-system, sans-serif;
+  --font-heading: "Space Grotesk", system-ui, sans-serif;
+
+  /* Colors */
+  --color-text: #e5e4e7;
+  --color-bg: #030303;
+  --color-border: #e5e4e7;
+  --color-accent: #22d3ee;
+  --color-primary: #FDC700;
+
+  /* UI extras */
+  --color-code-bg: #f4f3ec;
+  --color-accent-bg: rgba(34, 211, 238, 0.1);
+  --color-accent-border: rgba(34, 211, 238, 0.5);
+  --color-social-bg: rgba(244, 243, 236, 0.5);
+
+  --shadow:
+    rgba(0, 0, 0, 0.1) 0 10px 15px -3px,
+    rgba(0, 0, 0, 0.05) 0 4px 6px -2px;
+}
+
+/* ============== Base Styles ============== */
+:root {
+  font-size: 17px;
+  line-height: 1.1;
+  letter-spacing: 0.18px;
+}
+
+/* Reset */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  height: 100%;
+  width: 100%;
+  font-family: var(--font-sans);
+  color: var(--color-text);
+  background: var(--color-bg);
+  font-optical-sizing: auto;
+  background-image:
+  linear-gradient(rgba(255,255,255,0.04) 1px, transparent 1px),
+  linear-gradient(90deg, rgba(255,255,255,0.04) 1px, transparent 1px);
+
+background-size: 48px 48px;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* ============== Typography ============== */
+h1,
+h2 {
+  font-family: var(--font-heading);
+  font-weight: 600;
+  color: var(--color-text);
+}
+
+h1 {
+  font-size: 4rem;
+  letter-spacing: -0.03em;
+  margin: 0.5rem 0;
+}
+
+h2 {
+  font-size: 2.5rem;
+  line-height: 1.18;
+  letter-spacing: -0.01em;
+  margin: 0 0 0.5rem;
+}
+h3 {
+  font-size: 1.52rem;
+  line-height: 1.18;
+  letter-spacing: -0.01em;
+  margin: 0 0 0.5rem;
+}
+h4 {
+  font-size: 1.32rem;
+  line-height: 1.18;
+  letter-spacing: -0.01em;
+  margin: 0 0 0.5rem;
+}
+
+p {
+  margin: 0;
+  font-size: 17px;
+  line-height: 25px;
+}
+
+a {
+  font-weight: 200;
+  font-size: 16px;
+  color: inherit;
+  text-decoration: none;
+}
+
+/* ============== Containers ============== */
+.container {
+  width: 100%;
+  max-width: 1126px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.container-wide {
+  max-width: 1280px;
+  margin: 0 auto;
+  width: 100%;
+  padding-left: 16px;
+  padding-right: 16px;
+  height: auto;
+}
+
+.container-narrow {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+/* ============== Responsive ============== */
+@media (max-width: 640px) {
+  .container {
+    padding: 0 16px;
+  }
+}
+
+/* ============== Dark mode icon fix ============== */
+@media (prefers-color-scheme: dark) {
+  #social .button-icon {
+    filter: invert(1) brightness(2);
+  }
+}
+.hero-desc{
+  font-size: 21px;
+  line-height: 30px;
+}
